@@ -13,7 +13,7 @@ PotatoService primarily classifies exceptions into two categories:
 
 ### BusinessException Class:
 
-The `BusinessException` class serves as a blueprint for business rule exceptions. The class offers a default error message and allows for customization. If a specific message isn't provided, the class name is used as the error message for clarity.
+The BusinessException class serves as a blueprint for business rule exceptions. The class offers a default error message and allows for both customization and internationalization. Error messages can be explicit strings or codes, which can be particularly useful for front-end applications that interpret and display user-friendly messages based on these codes. Furthermore, when an error message or code is provided, the system leverages the gettext translation system to ensure that the returned message is localized based on the user's language preference. If a specific message isn't provided, the class name is used as the error message for clarity.
 
 Here's a glimpse of the `BusinessException` class:
 
