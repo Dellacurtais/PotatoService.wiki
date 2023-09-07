@@ -29,6 +29,7 @@ In summary, PotatoService offer a robust combination of essential features for w
 * [Exception Handling](https://github.com/Dellacurtais/PotatoService/wiki/Exception-Handling)
 * [Resource Management](https://github.com/Dellacurtais/PotatoService/wiki/Resource-Management)
 * [Services](https://github.com/Dellacurtais/PotatoService/wiki/Services)
+* [Models](https://github.com/Dellacurtais/PotatoService/wiki/Models)
 * [Using `doFilter` within Services](https://github.com/Dellacurtais/PotatoService/wiki/Using-%60doFilter%60-within-Services)
 * [Attributes](https://github.com/Dellacurtais/PotatoService/wiki/Attributes)
 * [Console Usage Guide](https://github.com/Dellacurtais/PotatoService/wiki/Console-Usage-Guide)
